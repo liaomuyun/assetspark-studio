@@ -1,0 +1,47 @@
+[
+  {
+    "ticket_id": "VG-201",
+    "title": "岛树 island_tree_02 季相与透贴去白边",
+    "status": "BLOCKED",
+    "version": "V1",
+    "groups": {
+      "模型": [
+        "models/island_tree_02.glb"
+      ],
+      "透贴": [
+        "pbr_qa/sample_foliage_unpadded_rgba.png",
+        "pbr_qa/foliage_unpadded_repaired.png"
+      ],
+      "季相变体": [
+        "foliage/hero_v1_spring.png",
+        "foliage/hero_v2_autumn.png",
+        "foliage/hero_v3_crimson.png",
+        "foliage/macro_round1_halo.png",
+        "foliage/macro_round2_healed.png"
+      ],
+      "诊断缓冲": [
+        "foliage/hero_wire_topology.png",
+        "foliage/buf_material_id.png"
+      ]
+    },
+    "note": "",
+    "revisions": []
+  },
+  {
+    "ticket_id": "VG-202",
+    "title": "庭院蕨类 SM_Courtyard_Fern LOD 验收",
+    "status": "IN_REVIEW",
+    "version": "V1",
+    "groups": {
+      "模型": [
+        "models/courtyard_fern.glb"
+      ],
+      "对照": [
+        "foliage/ue53_tree_spring.png",
+        "foliage/ue53_tree_autumn.png"
+      ]
+    },
+    "note": "",
+    "revisions": []
+  }
+]

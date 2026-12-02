@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "assetspark-game-ta-mcp": {
+      "command": "python",
+      "args": [
+        "-B",
+        "assetspark-game-studio/mcp_server/assetspark_mcp.py"
+      ],
+      "cwd": "."
+    }
+  }
+}

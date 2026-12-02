@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime caches & generated session artifacts
+assetspark-game-studio/data/.blender-runtime/
+assetspark-game-studio/data/.manifest.lock
+assetspark-game-studio/data/annotations/
+assetspark-game-studio/data/diagnostics/
+assetspark-game-studio/data/exports/
+assetspark-game-studio/data/uploads/
+assetspark-game-studio/data/repairs/
+assetspark-game-studio/data/library_*.json
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

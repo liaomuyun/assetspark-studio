@@ -1,0 +1,138 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "object_count": 5,
+  "mesh_names": [
+    "treasure_chest_bottom",
+    "treasure_chest_handle_left",
+    "treasure_chest_handle_right",
+    "treasure_chest_lid",
+    "treasure_chest_lock"
+  ],
+  "total_vertices": 58110,
+  "total_triangles": 103330,
+  "source_triangles": 103330,
+  "material_slots": {
+    "unique_names": [
+      "treasure_chest"
+    ],
+    "per_mesh": {
+      "treasure_chest_bottom": 1,
+      "treasure_chest_handle_left": 1,
+      "treasure_chest_handle_right": 1,
+      "treasure_chest_lid": 1,
+      "treasure_chest_lock": 1
+    },
+    "has_unassigned": false
+  },
+  "uv_layers": {
+    "count": 2,
+    "names": [
+      "UVMap",
+      "WearUV1"
+    ],
+    "per_mesh": {
+      "treasure_chest_bottom": [
+        "UVMap",
+        "WearUV1"
+      ],
+      "treasure_chest_handle_left": [
+        "UVMap",
+        "WearUV1"
+      ],
+      "treasure_chest_handle_right": [
+        "UVMap",
+        "WearUV1"
+      ],
+      "treasure_chest_lid": [
+        "UVMap",
+        "WearUV1"
+      ],
+      "treasure_chest_lock": [
+        "UVMap",
+        "WearUV1"
+      ]
+    },
+    "has_missing_uv": false
+  },
+  "world_bbox_m": [
+    0.9590365290641785,
+    0.5228534270353768,
+    0.618974588925587
+  ],
+  "has_non_uniform_scale": false,
+  "degenerate_faces_count": 0,
+  "has_normals_custom": true,
+  "source_path": "source/ai02_treasure_chest_pbr\\baked\\treasure_chest_dualuv.fbx",
+  "exported_preview_triangles": 103330,
+  "exported_glb": "public\\assets\\models\\treasure_chest_pbr.glb",
+  "removed_missing_image_nodes": [],
+  "max_tris": null,
+  "render_seconds": 1.7822486000368372,
+  "multiview_path": "public\\assets\\multiview\\treasure_chest_pbr_4view.png",
+  "preview_sha256": "d27698b57caca8f84a253e5d63fe1bbeb9f710e622568da5f7566465f3a82e7f",
+  "preview_telemetry": {
+    "blender_version": "4.5.14 LTS",
+    "object_count": 5,
+    "mesh_names": [
+      "treasure_chest_bottom_preview",
+      "treasure_chest_handle_left_preview",
+      "treasure_chest_handle_right_preview",
+      "treasure_chest_lid_preview",
+      "treasure_chest_lock_preview"
+    ],
+    "total_vertices": 89725,
+    "total_triangles": 103330,
+    "source_triangles": 103330,
+    "material_slots": {
+      "unique_names": [
+        "treasure_chest"
+      ],
+      "per_mesh": {
+        "treasure_chest_bottom_preview": 1,
+        "treasure_chest_handle_left_preview": 1,
+        "treasure_chest_handle_right_preview": 1,
+        "treasure_chest_lid_preview": 1,
+        "treasure_chest_lock_preview": 1
+      },
+      "has_unassigned": false
+    },
+    "uv_layers": {
+      "count": 2,
+      "names": [
+        "UVMap",
+        "UVMap.001"
+      ],
+      "per_mesh": {
+        "treasure_chest_bottom_preview": [
+          "UVMap",
+          "UVMap.001"
+        ],
+        "treasure_chest_handle_left_preview": [
+          "UVMap",
+          "UVMap.001"
+        ],
+        "treasure_chest_handle_right_preview": [
+          "UVMap",
+          "UVMap.001"
+        ],
+        "treasure_chest_lid_preview": [
+          "UVMap",
+          "UVMap.001"
+        ],
+        "treasure_chest_lock_preview": [
+          "UVMap",
+          "UVMap.001"
+        ]
+      },
+      "has_missing_uv": false
+    },
+    "world_bbox_m": [
+      0.9590365290641785,
+      0.5228534273337573,
+      0.618974506855011
+    ],
+    "has_non_uniform_scale": false,
+    "degenerate_faces_count": 0,
+    "has_normals_custom": true
+  }
+}

@@ -1,0 +1,2097 @@
+{
+  "assets": [
+    {
+      "asset_id": "auto_psd/char_dark_ui_defringed.png",
+      "bytes": 179325,
+      "compare_pair_id": "auto_psd/char_dark_ui_raw.png",
+      "dominant_colors": [
+        "#0e1420",
+        "#e0d4ce",
+        "#3b3c4a",
+        "#15141f",
+        "#11111e"
+      ],
+      "ext": ".png",
+      "folder": "auto_psd",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.772897+00:00",
+      "mtime_ts": 1796143101.772897,
+      "preview_url": "/assets/auto_psd/char_dark_ui_defringed.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.518471+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "auto_psd/char_dark_ui_defringed.png",
+      "sha256": "9c8740a49668a24df3bb84bd44efc371fc356c1c8760a2fbd0e5fa9cf14a7e9e",
+      "sha256_short": "9c8740a49668",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "character"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "auto_psd"
+        ]
+      },
+      "title": "char_dark_ui_defringed",
+      "version": "V2",
+      "width": 512
+    },
+    {
+      "asset_id": "auto_psd/char_dark_ui_raw.png",
+      "bytes": 184897,
+      "compare_pair_id": "auto_psd/char_dark_ui_defringed.png",
+      "dominant_colors": [
+        "#0e1420",
+        "#ddd1cb",
+        "#3c3c4b",
+        "#1a141e",
+        "#0f0f1c"
+      ],
+      "ext": ".png",
+      "folder": "auto_psd",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.760285+00:00",
+      "mtime_ts": 1796143101.760285,
+      "preview_url": "/assets/auto_psd/char_dark_ui_raw.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.525471+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "auto_psd/char_dark_ui_raw.png",
+      "sha256": "6aa48ca6a54a3d54bf1b8462d1da92f5694e8ada38ffe9272634069877b1f04f",
+      "sha256_short": "6aa48ca6a54a",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "character"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "auto_psd"
+        ]
+      },
+      "title": "char_dark_ui_raw",
+      "version": "V1",
+      "width": 512
+    },
+    {
+      "asset_id": "auto_psd/char_input_portrait.png",
+      "bytes": 282757,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#edf0f7",
+        "#a7a4a9",
+        "#f3f0f0",
+        "#ecf1f7",
+        "#f0f3f7"
+      ],
+      "ext": ".png",
+      "folder": "auto_psd",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.746983+00:00",
+      "mtime_ts": 1796143101.7469833,
+      "preview_url": "/assets/auto_psd/char_input_portrait.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.534018+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "auto_psd/char_input_portrait.png",
+      "sha256": "6331b532498c443aab7eb53d435c2d090663ef91bfdb7adc8571fa1c742d0eaa",
+      "sha256_short": "6331b532498c",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "character"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "auto_psd"
+        ]
+      },
+      "title": "char_input_portrait",
+      "version": "V1",
+      "width": 512
+    },
+    {
+      "asset_id": "auto_psd/game_2d_character_split.psd",
+      "bytes": 2585875,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#edf0f7",
+        "#a7a4a9",
+        "#f0f0f3",
+        "#ecf1f7",
+        "#eff2f6"
+      ],
+      "ext": ".psd",
+      "folder": "auto_psd",
+      "format": "PSD",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.789411+00:00",
+      "mtime_ts": 1796143101.7894113,
+      "preview_url": "/assets/auto_psd/char_input_portrait.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.619472+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "auto_psd/game_2d_character_split.psd",
+      "sha256": "19e517d69b8177e9b36b723c4cce9b623e7940eb114978e7dc389adc36e19db4",
+      "sha256_short": "19e517d69b81",
+      "tags": {
+        "asset_type": [
+          "layered_psd"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "character"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "auto_psd"
+        ]
+      },
+      "title": "game_2d_character_split",
+      "version": "V1",
+      "width": 512
+    },
+    {
+      "asset_id": "auto_psd/wuxia_input_concept.png",
+      "bytes": 1649425,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#141817",
+        "#767d78",
+        "#3b413e",
+        "#dcdcd0",
+        "#adb5b3"
+      ],
+      "ext": ".png",
+      "folder": "auto_psd",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.805679+00:00",
+      "mtime_ts": 1796143101.8056786,
+      "preview_url": "/assets/auto_psd/wuxia_input_concept.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.650503+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "auto_psd/wuxia_input_concept.png",
+      "sha256": "d701c307e6932c7f69c8bfe435ebd1a91ad57d55b6f0c8c09340fc7b35fa2e30",
+      "sha256_short": "d701c307e693",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "character"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "auto_psd"
+        ]
+      },
+      "title": "wuxia_input_concept",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "crate/crate-hero-01.png",
+      "bytes": 1140227,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#717577",
+        "#7f8686",
+        "#374042",
+        "#8e9495",
+        "#9ba3a1"
+      ],
+      "ext": ".png",
+      "folder": "crate",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.650713+00:00",
+      "mtime_ts": 1796143101.650713,
+      "preview_url": "/assets/crate/crate-hero-01.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.241080+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "crate/crate-hero-01.png",
+      "sha256": "763277fbc5fad795e4fb6a23c01e88c3eae634a2f93adb247ac3375b910bd2a1",
+      "sha256_short": "763277fbc5fa",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "hard_surface"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "treasure_chest"
+        ]
+      },
+      "title": "crate-hero-01",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "crate/crate-hero-03.png",
+      "bytes": 1243856,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#747879",
+        "#828888",
+        "#919696",
+        "#4c5151",
+        "#a0a7a3"
+      ],
+      "ext": ".png",
+      "folder": "crate",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.666830+00:00",
+      "mtime_ts": 1796143101.6668296,
+      "preview_url": "/assets/crate/crate-hero-03.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.269810+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "crate/crate-hero-03.png",
+      "sha256": "8000519425529c760375ad3a9934ca9e69f00038223261149ac1f3e4ef1e8e92",
+      "sha256_short": "800051942552",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "hard_surface"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "treasure_chest"
+        ]
+      },
+      "title": "crate-hero-03",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "crate/crate-uv1.png",
+      "bytes": 143629,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#14191d",
+        "#69b1a3"
+      ],
+      "ext": ".png",
+      "folder": "crate",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 2048,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.682839+00:00",
+      "mtime_ts": 1796143101.682839,
+      "preview_url": "/assets/crate/crate-uv1.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.321884+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "crate/crate-uv1.png",
+      "sha256": "7b9604f65ee45be1f35337aed948b7f33396bda4ada73e42a2e7bb4c8fc90635",
+      "sha256_short": "7b9604f65ee4",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "hard_surface"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "treasure_chest"
+        ]
+      },
+      "title": "crate-uv1",
+      "version": "V1",
+      "width": 2048
+    },
+    {
+      "asset_id": "crate/tex_02_basecolor.png",
+      "bytes": 2328066,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#1a2225",
+        "#586353",
+        "#242928",
+        "#373831",
+        "#1b2225"
+      ],
+      "ext": ".png",
+      "folder": "crate",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 2048,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.711969+00:00",
+      "mtime_ts": 1796143101.7119691,
+      "preview_url": "/assets/crate/tex_02_basecolor.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.400584+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "crate/tex_02_basecolor.png",
+      "sha256": "677df0fc01380d465fad08aa7f4bf93550fbe6e292e08b3032855415d7d04a00",
+      "sha256_short": "677df0fc0138",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "hard_surface"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "treasure_chest"
+        ]
+      },
+      "title": "tex_02_basecolor",
+      "version": "V1",
+      "width": 2048
+    },
+    {
+      "asset_id": "crate/tex_02_orm.png",
+      "bytes": 3234793,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#827400",
+        "#f77400",
+        "#f17b05",
+        "#818c0d",
+        "#f6a60d"
+      ],
+      "ext": ".png",
+      "folder": "crate",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 2048,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.730507+00:00",
+      "mtime_ts": 1796143101.730507,
+      "preview_url": "/assets/crate/tex_02_orm.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.493451+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "crate/tex_02_orm.png",
+      "sha256": "c6973760f8078c6719e5334c2081b6993c220dfc1e96026a4471318ad0129ddd",
+      "sha256_short": "c6973760f807",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "hard_surface"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "treasure_chest"
+        ]
+      },
+      "title": "tex_02_orm",
+      "version": "V1",
+      "width": 2048
+    },
+    {
+      "asset_id": "crate/tex_normal.png",
+      "bytes": 432869,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#807fff",
+        "#a37ff4",
+        "#7a81f9",
+        "#8275ed",
+        "#8384fc"
+      ],
+      "ext": ".png",
+      "folder": "crate",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 1024,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.697559+00:00",
+      "mtime_ts": 1796143101.6975586,
+      "preview_url": "/assets/crate/tex_normal.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.510468+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "crate/tex_normal.png",
+      "sha256": "d585978ae7f6b032de7fd281689840a2b6a71c4c19bcb11ecdd87a2c433121bc",
+      "sha256_short": "d585978ae7f6",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "hard_surface"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "treasure_chest"
+        ]
+      },
+      "title": "tex_normal",
+      "version": "V1",
+      "width": 1024
+    },
+    {
+      "asset_id": "foliage/buf_material_id.png",
+      "bytes": 1137953,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#000000",
+        "#e3cea2",
+        "#a9c8b2",
+        "#010000",
+        "#807853"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.494314+00:00",
+      "mtime_ts": 1796143101.4943144,
+      "preview_url": "/assets/foliage/buf_material_id.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.782959+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/buf_material_id.png",
+      "sha256": "94879f418f30d990d8ed45501ddbf970f658408433af32e0b946d1ae026b58bb",
+      "sha256_short": "94879f418f30",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "buf_material_id",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/hero_round1_halo.png",
+      "bytes": 1229991,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#000000",
+        "#90723f",
+        "#181309",
+        "#010000",
+        "#000001"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.384794+00:00",
+      "mtime_ts": 1796143101.384794,
+      "preview_url": "/assets/foliage/hero_round1_halo.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.806150+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/hero_round1_halo.png",
+      "sha256": "4c6c47a05d5a5addf60baced6c981a033d349cce46111ef6f6e016440aed5c2f",
+      "sha256_short": "4c6c47a05d5a",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "hero_round1_halo",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/hero_v1_spring.png",
+      "bytes": 1175373,
+      "compare_pair_id": "foliage/hero_v2_autumn.png",
+      "dominant_colors": [
+        "#000000",
+        "#3e3e24",
+        "#0c0d08",
+        "#000001",
+        "#7e7c53"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.310308+00:00",
+      "mtime_ts": 1796143101.3103082,
+      "preview_url": "/assets/foliage/hero_v1_spring.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.827156+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/hero_v1_spring.png",
+      "sha256": "0b363fb38b5365d9eac389fa561cffdcbfbd3a21df418fb3e01e291696ac4fa6",
+      "sha256_short": "0b363fb38b53",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "hero_v1_spring",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/hero_v2_autumn.png",
+      "bytes": 1218573,
+      "compare_pair_id": "foliage/hero_v1_spring.png",
+      "dominant_colors": [
+        "#000000",
+        "#907232",
+        "#151107",
+        "#010000",
+        "#000001"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.348417+00:00",
+      "mtime_ts": 1796143101.3484168,
+      "preview_url": "/assets/foliage/hero_v2_autumn.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.849827+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/hero_v2_autumn.png",
+      "sha256": "b856cbbae844bbf6e94f2c8afbc8aea55b9203c8f1c761b033eaec8bac404241",
+      "sha256_short": "b856cbbae844",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "hero_v2_autumn",
+      "version": "V2",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/hero_v3_crimson.png",
+      "bytes": 1203946,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#000000",
+        "#88492f",
+        "#1b0904",
+        "#000001",
+        "#090000"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.365062+00:00",
+      "mtime_ts": 1796143101.3650622,
+      "preview_url": "/assets/foliage/hero_v3_crimson.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.871651+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/hero_v3_crimson.png",
+      "sha256": "d2dc2ae7a1f7d0a89c66d1107d13c06b5837c0321817154689b5f6df7a76071d",
+      "sha256_short": "d2dc2ae7a1f7",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "hero_v3_crimson",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/hero_wire_topology.png",
+      "bytes": 1227084,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#000000",
+        "#546a74",
+        "#172b33",
+        "#a2a7a8",
+        "#000001"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.476108+00:00",
+      "mtime_ts": 1796143101.4761078,
+      "preview_url": "/assets/foliage/hero_wire_topology.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.893804+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/hero_wire_topology.png",
+      "sha256": "f35d3a47d2d112898042e7d9fc5b41bd8e9eccfdbefd8e411e41fac5e391b0af",
+      "sha256_short": "f35d3a47d2d1",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "hero_wire_topology",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/macro_round1_halo.png",
+      "bytes": 1759621,
+      "compare_pair_id": "foliage/macro_round2_healed.png",
+      "dominant_colors": [
+        "#010100",
+        "#100d04",
+        "#3d2f10",
+        "#7c5d1a",
+        "#b68e41"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.402872+00:00",
+      "mtime_ts": 1796143101.4028723,
+      "preview_url": "/assets/foliage/macro_round1_halo.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.926026+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/macro_round1_halo.png",
+      "sha256": "18ee690265e66a4ec48b799196b3963be7b444f24a7b20b51b89c9ecb91c99fd",
+      "sha256_short": "18ee690265e6",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "macro_round1_halo",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/macro_round2_healed.png",
+      "bytes": 1711770,
+      "compare_pair_id": "foliage/macro_round1_halo.png",
+      "dominant_colors": [
+        "#000101",
+        "#40300d",
+        "#9b7726",
+        "#191104",
+        "#080703"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.422893+00:00",
+      "mtime_ts": 1796143101.4228928,
+      "preview_url": "/assets/foliage/macro_round2_healed.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.958133+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/macro_round2_healed.png",
+      "sha256": "1798d68899ac2788744fa7a25bb1227f15359f0de8c40f7b951cd12055482251",
+      "sha256_short": "1798d68899ac",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "macro_round2_healed",
+      "version": "V2",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/ue53_tree_autumn.png",
+      "bytes": 2244875,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#3f2813",
+        "#533b20",
+        "#0c0b08",
+        "#936419",
+        "#684a24"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.459597+00:00",
+      "mtime_ts": 1796143101.4595969,
+      "preview_url": "/assets/foliage/ue53_tree_autumn.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:33.992812+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/ue53_tree_autumn.png",
+      "sha256": "8b3dc11e27e6acb9c1d5547567ee131c8a75f3d3b140ba17f7a85a3b92e229cb",
+      "sha256_short": "8b3dc11e27e6",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "ue53_tree_autumn",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "foliage/ue53_tree_spring.png",
+      "bytes": 1624447,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#121405",
+        "#040503",
+        "#403a2b",
+        "#2b291b",
+        "#554e3b"
+      ],
+      "ext": ".png",
+      "folder": "foliage",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 720,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.440082+00:00",
+      "mtime_ts": 1796143101.4400816,
+      "preview_url": "/assets/foliage/ue53_tree_spring.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.024220+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "foliage/ue53_tree_spring.png",
+      "sha256": "4a0438b10659d5f374e72e441a418b814d0a66b07aa997b6f06261b1fc3cca79",
+      "sha256_short": "4a0438b10659",
+      "tags": {
+        "asset_type": [
+          "render_proof"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "ue53_tree_spring",
+      "version": "V1",
+      "width": 1280
+    },
+    {
+      "asset_id": "models/courtyard_fern.glb",
+      "bytes": 68688,
+      "compare_pair_id": null,
+      "dominant_colors": [],
+      "ext": ".glb",
+      "folder": "models",
+      "format": "GLB",
+      "gate_status": "UNVERIFIED",
+      "height": null,
+      "metadata": {
+        "blender_version": "4.5.14 LTS",
+        "degenerate_faces_count": 0,
+        "exported_glb": "public\\assets\\models\\courtyard_fern.glb",
+        "exported_preview_triangles": 2384,
+        "has_non_uniform_scale": false,
+        "has_normals_custom": true,
+        "material_slots": {
+          "has_unassigned": false,
+          "per_mesh": {
+            "proto_fern.001": 1
+          },
+          "unique_names": [
+            "fern_02"
+          ]
+        },
+        "max_tris": null,
+        "mesh_names": [
+          "proto_fern.001"
+        ],
+        "multiview_path": "public\\assets\\multiview\\courtyard_fern_4view.png",
+        "object_count": 1,
+        "preview_sha256": "4a7617a68d3c5996b0bf28305041c14b2c43fb6df233a8d480431a7299f7d89f",
+        "preview_telemetry": {
+          "blender_version": "4.5.14 LTS",
+          "degenerate_faces_count": 0,
+          "has_non_uniform_scale": false,
+          "has_normals_custom": true,
+          "material_slots": {
+            "has_unassigned": false,
+            "per_mesh": {
+              "proto_fern.001_preview": 1
+            },
+            "unique_names": [
+              "fern_02"
+            ]
+          },
+          "mesh_names": [
+            "proto_fern.001_preview"
+          ],
+          "object_count": 1,
+          "source_triangles": 2384,
+          "total_triangles": 2384,
+          "total_vertices": 1660,
+          "uv_layers": {
+            "count": 1,
+            "has_missing_uv": false,
+            "names": [
+              "UVMap"
+            ],
+            "per_mesh": {
+              "proto_fern.001_preview": [
+                "UVMap"
+              ]
+            }
+          },
+          "world_bbox_m": [
+            0.9897474050521851,
+            0.8936897218227386,
+            0.4276947118341923
+          ]
+        },
+        "removed_missing_image_nodes": [],
+        "render_seconds": 1.3889249000349082,
+        "source_path": "source/ai04_arch_pcg_courtyard\\baked\\ue53_assets\\SM_Courtyard_Fern.fbx",
+        "source_triangles": 2384,
+        "total_triangles": 2384,
+        "total_vertices": 1590,
+        "uv_layers": {
+          "count": 1,
+          "has_missing_uv": false,
+          "names": [
+            "UVMap"
+          ],
+          "per_mesh": {
+            "proto_fern.001": [
+              "UVMap"
+            ]
+          }
+        },
+        "world_bbox_m": [
+          0.9897474050521851,
+          0.8936897341632268,
+          0.427694687747938
+        ]
+      },
+      "mtime_iso": "2026-12-01T16:38:40.814825+00:00",
+      "mtime_ts": 1796143120.8148248,
+      "preview_url": "/assets/multiview/courtyard_fern_4view.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "ai_ta_pipelines",
+        "updated_at": "2026-12-02T12:52:34.652503+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "models/courtyard_fern.glb",
+      "sha256": "4a7617a68d3c5996b0bf28305041c14b2c43fb6df233a8d480431a7299f7d89f",
+      "sha256_short": "4a7617a68d3c",
+      "tags": {
+        "asset_type": [
+          "mesh_3d"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "courtyard_pcg"
+        ]
+      },
+      "title": "courtyard_fern",
+      "version": "V1",
+      "width": null
+    },
+    {
+      "asset_id": "models/island_tree_02.glb",
+      "bytes": 70203496,
+      "compare_pair_id": null,
+      "dominant_colors": [],
+      "ext": ".glb",
+      "folder": "models",
+      "format": "GLB",
+      "gate_status": "UNVERIFIED",
+      "height": null,
+      "metadata": {
+        "blender_version": "4.5.14 LTS",
+        "degenerate_faces_count": 0,
+        "exported_glb": "public\\assets\\models\\island_tree_02.glb",
+        "exported_preview_triangles": 45000,
+        "has_non_uniform_scale": false,
+        "has_normals_custom": true,
+        "material_slots": {
+          "has_unassigned": false,
+          "per_mesh": {
+            "island_tree_02_LOD1": 3
+          },
+          "unique_names": [
+            "island_tree_02",
+            "island_tree_02_branches",
+            "island_tree_02_leaves"
+          ]
+        },
+        "max_tris": 45000,
+        "mesh_names": [
+          "island_tree_02_LOD1"
+        ],
+        "multiview_path": "public\\assets\\multiview\\island_tree_02_4view.png",
+        "object_count": 1,
+        "preview_sha256": "839f995de48dce9b6acd34bf8a50595da815dc0bc710822248f06a77a3de4158",
+        "preview_telemetry": {
+          "blender_version": "4.5.14 LTS",
+          "degenerate_faces_count": 0,
+          "has_non_uniform_scale": false,
+          "has_normals_custom": true,
+          "material_slots": {
+            "has_unassigned": false,
+            "per_mesh": {
+              "island_tree_02_LOD1_preview": 3
+            },
+            "unique_names": [
+              "island_tree_02",
+              "island_tree_02_branches",
+              "island_tree_02_leaves"
+            ]
+          },
+          "mesh_names": [
+            "island_tree_02_LOD1_preview"
+          ],
+          "object_count": 1,
+          "source_triangles": 45000,
+          "total_triangles": 45000,
+          "total_vertices": 100986,
+          "uv_layers": {
+            "count": 1,
+            "has_missing_uv": false,
+            "names": [
+              "UVMap"
+            ],
+            "per_mesh": {
+              "island_tree_02_LOD1_preview": [
+                "UVMap"
+              ]
+            }
+          },
+          "world_bbox_m": [
+            3.9500558376312256,
+            4.073254466056824,
+            3.4087914638221264
+          ]
+        },
+        "removed_missing_image_nodes": [],
+        "render_seconds": 2.2562722000293434,
+        "source_path": "source/baked\\island_tree_02_lod1.fbx",
+        "source_triangles": 322050,
+        "total_triangles": 322050,
+        "total_vertices": 353477,
+        "uv_layers": {
+          "count": 1,
+          "has_missing_uv": false,
+          "names": [
+            "UVMap"
+          ],
+          "per_mesh": {
+            "island_tree_02_LOD1": [
+              "UVMap"
+            ]
+          }
+        },
+        "world_bbox_m": [
+          4.19370436668396,
+          4.078536172714154,
+          3.4089040593692808
+        ]
+      },
+      "mtime_iso": "2026-12-01T16:38:36.365702+00:00",
+      "mtime_ts": 1796143116.3657024,
+      "preview_url": "/assets/multiview/island_tree_02_4view.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "ai_ta_pipelines",
+        "updated_at": "2026-12-02T12:52:34.715683+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "models/island_tree_02.glb",
+      "sha256": "839f995de48dce9b6acd34bf8a50595da815dc0bc710822248f06a77a3de4158",
+      "sha256_short": "839f995de48d",
+      "tags": {
+        "asset_type": [
+          "mesh_3d"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "bark"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "island_tree_02"
+        ]
+      },
+      "title": "island_tree_02",
+      "version": "V1",
+      "width": null
+    },
+    {
+      "asset_id": "models/treasure_chest_pbr.glb",
+      "bytes": 30537576,
+      "compare_pair_id": null,
+      "dominant_colors": [],
+      "ext": ".glb",
+      "folder": "models",
+      "format": "GLB",
+      "gate_status": "UNVERIFIED",
+      "height": null,
+      "metadata": {
+        "blender_version": "4.5.14 LTS",
+        "degenerate_faces_count": 0,
+        "exported_glb": "public\\assets\\models\\treasure_chest_pbr.glb",
+        "exported_preview_triangles": 103330,
+        "has_non_uniform_scale": false,
+        "has_normals_custom": true,
+        "material_slots": {
+          "has_unassigned": false,
+          "per_mesh": {
+            "treasure_chest_bottom": 1,
+            "treasure_chest_handle_left": 1,
+            "treasure_chest_handle_right": 1,
+            "treasure_chest_lid": 1,
+            "treasure_chest_lock": 1
+          },
+          "unique_names": [
+            "treasure_chest"
+          ]
+        },
+        "max_tris": null,
+        "mesh_names": [
+          "treasure_chest_bottom",
+          "treasure_chest_handle_left",
+          "treasure_chest_handle_right",
+          "treasure_chest_lid",
+          "treasure_chest_lock"
+        ],
+        "multiview_path": "public\\assets\\multiview\\treasure_chest_pbr_4view.png",
+        "object_count": 5,
+        "preview_sha256": "d27698b57caca8f84a253e5d63fe1bbeb9f710e622568da5f7566465f3a82e7f",
+        "preview_telemetry": {
+          "blender_version": "4.5.14 LTS",
+          "degenerate_faces_count": 0,
+          "has_non_uniform_scale": false,
+          "has_normals_custom": true,
+          "material_slots": {
+            "has_unassigned": false,
+            "per_mesh": {
+              "treasure_chest_bottom_preview": 1,
+              "treasure_chest_handle_left_preview": 1,
+              "treasure_chest_handle_right_preview": 1,
+              "treasure_chest_lid_preview": 1,
+              "treasure_chest_lock_preview": 1
+            },
+            "unique_names": [
+              "treasure_chest"
+            ]
+          },
+          "mesh_names": [
+            "treasure_chest_bottom_preview",
+            "treasure_chest_handle_left_preview",
+            "treasure_chest_handle_right_preview",
+            "treasure_chest_lid_preview",
+            "treasure_chest_lock_preview"
+          ],
+          "object_count": 5,
+          "source_triangles": 103330,
+          "total_triangles": 103330,
+          "total_vertices": 89725,
+          "uv_layers": {
+            "count": 2,
+            "has_missing_uv": false,
+            "names": [
+              "UVMap",
+              "UVMap.001"
+            ],
+            "per_mesh": {
+              "treasure_chest_bottom_preview": [
+                "UVMap",
+                "UVMap.001"
+              ],
+              "treasure_chest_handle_left_preview": [
+                "UVMap",
+                "UVMap.001"
+              ],
+              "treasure_chest_handle_right_preview": [
+                "UVMap",
+                "UVMap.001"
+              ],
+              "treasure_chest_lid_preview": [
+                "UVMap",
+                "UVMap.001"
+              ],
+              "treasure_chest_lock_preview": [
+                "UVMap",
+                "UVMap.001"
+              ]
+            }
+          },
+          "world_bbox_m": [
+            0.9590365290641785,
+            0.5228534273337573,
+            0.618974506855011
+          ]
+        },
+        "removed_missing_image_nodes": [],
+        "render_seconds": 1.7822486000368372,
+        "source_path": "source/ai02_treasure_chest_pbr\\baked\\treasure_chest_dualuv.fbx",
+        "source_triangles": 103330,
+        "total_triangles": 103330,
+        "total_vertices": 58110,
+        "uv_layers": {
+          "count": 2,
+          "has_missing_uv": false,
+          "names": [
+            "UVMap",
+            "WearUV1"
+          ],
+          "per_mesh": {
+            "treasure_chest_bottom": [
+              "UVMap",
+              "WearUV1"
+            ],
+            "treasure_chest_handle_left": [
+              "UVMap",
+              "WearUV1"
+            ],
+            "treasure_chest_handle_right": [
+              "UVMap",
+              "WearUV1"
+            ],
+            "treasure_chest_lid": [
+              "UVMap",
+              "WearUV1"
+            ],
+            "treasure_chest_lock": [
+              "UVMap",
+              "WearUV1"
+            ]
+          }
+        },
+        "world_bbox_m": [
+          0.9590365290641785,
+          0.5228534270353768,
+          0.618974588925587
+        ]
+      },
+      "mtime_iso": "2026-12-01T16:38:25.046016+00:00",
+      "mtime_ts": 1796143105.0460157,
+      "preview_url": "/assets/multiview/treasure_chest_pbr_4view.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "ai_ta_pipelines",
+        "updated_at": "2026-12-02T12:52:34.744708+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "models/treasure_chest_pbr.glb",
+      "sha256": "d27698b57caca8f84a253e5d63fe1bbeb9f710e622568da5f7566465f3a82e7f",
+      "sha256_short": "d27698b57cac",
+      "tags": {
+        "asset_type": [
+          "mesh_3d"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "hard_surface"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "treasure_chest"
+        ]
+      },
+      "title": "treasure_chest_pbr",
+      "version": "V1",
+      "width": null
+    },
+    {
+      "asset_id": "pbr_qa/albedo_energy_bad_repaired.png",
+      "bytes": 808545,
+      "compare_pair_id": "pbr_qa/sample_albedo_energy_bad.png",
+      "dominant_colors": [
+        "#755140",
+        "#2f231e",
+        "#5c4134",
+        "#7b5e4f",
+        "#d4bea5"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.634904+00:00",
+      "mtime_ts": 1796143101.6349044,
+      "preview_url": "/assets/pbr_qa/albedo_energy_bad_repaired.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.045993+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/albedo_energy_bad_repaired.png",
+      "sha256": "423cbfe63054f3befcbdbd7624ef6a9f779d82cd9bafbfc89954cf97ea8d4473",
+      "sha256_short": "423cbfe63054",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "albedo_energy_bad_repaired",
+      "version": "V2",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/foliage_unpadded_repaired.png",
+      "bytes": 233919,
+      "compare_pair_id": "pbr_qa/sample_foliage_unpadded_rgba.png",
+      "dominant_colors": [
+        "#4d5915",
+        "#6d732b",
+        "#404f14",
+        "#5b631a",
+        "#a0a05d"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.523592+00:00",
+      "mtime_ts": 1796143101.5235918,
+      "preview_url": "/assets/pbr_qa/foliage_unpadded_repaired.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.059377+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/foliage_unpadded_repaired.png",
+      "sha256": "b722fcab28e368917bd4f6eb165035b1cbc643578f73d47ff99bfbda24ab077f",
+      "sha256_short": "b722fcab28e3",
+      "tags": {
+        "asset_type": [
+          "foliage_rgba"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "foliage_unpadded_repaired",
+      "version": "V2",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/normal_corrupt_repaired.png",
+      "bytes": 850207,
+      "compare_pair_id": "pbr_qa/sample_normal_corrupt.png",
+      "dominant_colors": [
+        "#a485f2",
+        "#5f99ee",
+        "#5152dd",
+        "#a95ce3",
+        "#acaede"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.551235+00:00",
+      "mtime_ts": 1796143101.551235,
+      "preview_url": "/assets/pbr_qa/normal_corrupt_repaired.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.083527+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/normal_corrupt_repaired.png",
+      "sha256": "ee430e20e82e21fcc21b6ba5a92ea54a768eaf8c052ed7b48f76e767c56374f6",
+      "sha256_short": "ee430e20e82e",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "normal_corrupt_repaired",
+      "version": "V2",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/roughness_clipped_repaired.png",
+      "bytes": 409825,
+      "compare_pair_id": "pbr_qa/sample_roughness_clipped.png",
+      "dominant_colors": [
+        "#9a9a9a",
+        "#c8c8c8",
+        "#afafaf",
+        "#555555",
+        "#eaeaea"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.606846+00:00",
+      "mtime_ts": 1796143101.606846,
+      "preview_url": "/assets/pbr_qa/roughness_clipped_repaired.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.098581+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/roughness_clipped_repaired.png",
+      "sha256": "82be45faa2dbd5440eff65ccc72c1348e0dd53127fb5deb0dff57554efe5d931",
+      "sha256_short": "82be45faa2db",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "roughness_clipped_repaired",
+      "version": "V2",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/sample_albedo_energy_bad.png",
+      "bytes": 838002,
+      "compare_pair_id": "pbr_qa/albedo_energy_bad_repaired.png",
+      "dominant_colors": [
+        "#755140",
+        "#5c4134",
+        "#281a14",
+        "#7b5e4f",
+        "#dbc1a6"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.621905+00:00",
+      "mtime_ts": 1796143101.6219046,
+      "preview_url": "/assets/pbr_qa/sample_albedo_energy_bad.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.120092+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/sample_albedo_energy_bad.png",
+      "sha256": "28b9786efc11194bb4c8ab598c724dc8ebe0d9474a13183abbc12a8d63e91c0e",
+      "sha256_short": "28b9786efc11",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "sample_albedo_energy_bad",
+      "version": "V1",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/sample_foliage_unpadded_rgba.png",
+      "bytes": 217526,
+      "compare_pair_id": "pbr_qa/foliage_unpadded_repaired.png",
+      "dominant_colors": [
+        "#4d5915",
+        "#5c651c",
+        "#404f14",
+        "#73772c",
+        "#b1b076"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.510092+00:00",
+      "mtime_ts": 1796143101.5100918,
+      "preview_url": "/assets/pbr_qa/sample_foliage_unpadded_rgba.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.131383+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/sample_foliage_unpadded_rgba.png",
+      "sha256": "21b8c9378dfe291643bf80b022b2e6705939591ee7201226b8155ddb82203950",
+      "sha256_short": "21b8c9378dfe",
+      "tags": {
+        "asset_type": [
+          "foliage_rgba"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "leaves"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "sample_foliage_unpadded_rgba",
+      "version": "V1",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/sample_normal_bc5_xy_only.png",
+      "bytes": 730099,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#5e9900",
+        "#a37100",
+        "#515200",
+        "#a99b00",
+        "#af4700"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.579732+00:00",
+      "mtime_ts": 1796143101.5797322,
+      "preview_url": "/assets/pbr_qa/sample_normal_bc5_xy_only.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.152853+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/sample_normal_bc5_xy_only.png",
+      "sha256": "945d75e0e27d3ab55bc5a4aecdd98f3349b39ea72aef8edb50e95fb3644b7afd",
+      "sha256_short": "945d75e0e27d",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "sample_normal_bc5_xy_only",
+      "version": "V1",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/sample_normal_corrupt.png",
+      "bytes": 808603,
+      "compare_pair_id": "pbr_qa/normal_corrupt_repaired.png",
+      "dominant_colors": [
+        "#6298ea",
+        "#a186e1",
+        "#5e61d0",
+        "#a165d9",
+        "#a4a8db"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.536606+00:00",
+      "mtime_ts": 1796143101.5366063,
+      "preview_url": "/assets/pbr_qa/sample_normal_corrupt.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.175855+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/sample_normal_corrupt.png",
+      "sha256": "72e55755a2d9a1f6877f27b8d06a0c429bf44f168675c3a055b79a69dc6432d0",
+      "sha256_short": "72e55755a2d9",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "sample_normal_corrupt",
+      "version": "V1",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/sample_normal_opengl_yflip.png",
+      "bytes": 851292,
+      "compare_pair_id": null,
+      "dominant_colors": [
+        "#a28cf2",
+        "#5e65ee",
+        "#52acde",
+        "#a964e8",
+        "#afb6d6"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.564705+00:00",
+      "mtime_ts": 1796143101.5647051,
+      "preview_url": "/assets/pbr_qa/sample_normal_opengl_yflip.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.199387+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/sample_normal_opengl_yflip.png",
+      "sha256": "f3b0c87e5cbd564024015dcd18bad744e027cd3566ce3a68247f9d495796a5f8",
+      "sha256_short": "f3b0c87e5cbd",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "sample_normal_opengl_yflip",
+      "version": "V1",
+      "width": 768
+    },
+    {
+      "asset_id": "pbr_qa/sample_roughness_clipped.png",
+      "bytes": 409766,
+      "compare_pair_id": "pbr_qa/roughness_clipped_repaired.png",
+      "dominant_colors": [
+        "#9a9a9a",
+        "#c8c8c8",
+        "#afafaf",
+        "#515151",
+        "#f2f2f2"
+      ],
+      "ext": ".png",
+      "folder": "pbr_qa",
+      "format": "PNG",
+      "gate_status": "UNVERIFIED",
+      "height": 768,
+      "metadata": {},
+      "mtime_iso": "2026-12-01T16:38:21.593242+00:00",
+      "mtime_ts": 1796143101.5932422,
+      "preview_url": "/assets/pbr_qa/sample_roughness_clipped.png",
+      "provenance": {
+        "params": {},
+        "script": "scripts/stage_real_assets.py",
+        "source": "forgecanvas-ai-ta",
+        "updated_at": "2026-12-02T12:52:34.213391+00:00"
+      },
+      "qa_summary": {},
+      "redacted_title": "",
+      "rel_path": "pbr_qa/sample_roughness_clipped.png",
+      "sha256": "e74814e8491b6c30aecc8e786c7f954371459316b132d63ec5af6a2d2ba0878f",
+      "sha256_short": "e74814e8491b",
+      "tags": {
+        "asset_type": [
+          "pbr_texture"
+        ],
+        "engine_target": [
+          "cross_engine"
+        ],
+        "material_slot": [
+          "environment"
+        ],
+        "qa_state": [
+          "UNVERIFIED"
+        ],
+        "series": [
+          "pbr_qa"
+        ]
+      },
+      "title": "sample_roughness_clipped",
+      "version": "V1",
+      "width": 768
+    }
+  ],
+  "redacted": false,
+  "vocab": {
+    "asset_type": [
+      "foliage_rgba",
+      "pbr_texture",
+      "mesh_3d",
+      "layered_psd",
+      "render_proof"
+    ],
+    "engine_target": [
+      "ue5",
+      "unity_urp",
+      "cross_engine"
+    ],
+    "material_slot": [
+      "leaves",
+      "bark",
+      "hard_surface",
+      "character",
+      "environment"
+    ],
+    "qa_state": [
+      "PASS",
+      "WARN",
+      "BLOCKED",
+      "UNVERIFIED"
+    ],
+    "series": [
+      "island_tree_02",
+      "treasure_chest",
+      "pbr_qa",
+      "auto_psd",
+      "courtyard_pcg"
+    ]
+  }
+}

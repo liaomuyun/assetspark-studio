@@ -1,0 +1,86 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "object_count": 1,
+  "mesh_names": [
+    "proto_fern.001"
+  ],
+  "total_vertices": 1590,
+  "total_triangles": 2384,
+  "source_triangles": 2384,
+  "material_slots": {
+    "unique_names": [
+      "fern_02"
+    ],
+    "per_mesh": {
+      "proto_fern.001": 1
+    },
+    "has_unassigned": false
+  },
+  "uv_layers": {
+    "count": 1,
+    "names": [
+      "UVMap"
+    ],
+    "per_mesh": {
+      "proto_fern.001": [
+        "UVMap"
+      ]
+    },
+    "has_missing_uv": false
+  },
+  "world_bbox_m": [
+    0.9897474050521851,
+    0.8936897341632268,
+    0.427694687747938
+  ],
+  "has_non_uniform_scale": false,
+  "degenerate_faces_count": 0,
+  "has_normals_custom": true,
+  "source_path": "source/ai04_arch_pcg_courtyard\\baked\\ue53_assets\\SM_Courtyard_Fern.fbx",
+  "exported_preview_triangles": 2384,
+  "exported_glb": "public\\assets\\models\\courtyard_fern.glb",
+  "removed_missing_image_nodes": [],
+  "max_tris": null,
+  "render_seconds": 1.3889249000349082,
+  "multiview_path": "public\\assets\\multiview\\courtyard_fern_4view.png",
+  "preview_sha256": "4a7617a68d3c5996b0bf28305041c14b2c43fb6df233a8d480431a7299f7d89f",
+  "preview_telemetry": {
+    "blender_version": "4.5.14 LTS",
+    "object_count": 1,
+    "mesh_names": [
+      "proto_fern.001_preview"
+    ],
+    "total_vertices": 1660,
+    "total_triangles": 2384,
+    "source_triangles": 2384,
+    "material_slots": {
+      "unique_names": [
+        "fern_02"
+      ],
+      "per_mesh": {
+        "proto_fern.001_preview": 1
+      },
+      "has_unassigned": false
+    },
+    "uv_layers": {
+      "count": 1,
+      "names": [
+        "UVMap"
+      ],
+      "per_mesh": {
+        "proto_fern.001_preview": [
+          "UVMap"
+        ]
+      },
+      "has_missing_uv": false
+    },
+    "world_bbox_m": [
+      0.9897474050521851,
+      0.8936897218227386,
+      0.4276947118341923
+    ],
+    "has_non_uniform_scale": false,
+    "degenerate_faces_count": 0,
+    "has_normals_custom": true
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "object_count": 1,
+  "mesh_names": [
+    "island_tree_02_LOD1"
+  ],
+  "total_vertices": 353477,
+  "total_triangles": 322050,
+  "source_triangles": 322050,
+  "material_slots": {
+    "unique_names": [
+      "island_tree_02",
+      "island_tree_02_branches",
+      "island_tree_02_leaves"
+    ],
+    "per_mesh": {
+      "island_tree_02_LOD1": 3
+    },
+    "has_unassigned": false
+  },
+  "uv_layers": {
+    "count": 1,
+    "names": [
+      "UVMap"
+    ],
+    "per_mesh": {
+      "island_tree_02_LOD1": [
+        "UVMap"
+      ]
+    },
+    "has_missing_uv": false
+  },
+  "world_bbox_m": [
+    4.19370436668396,
+    4.078536172714154,
+    3.4089040593692808
+  ],
+  "has_non_uniform_scale": false,
+  "degenerate_faces_count": 0,
+  "has_normals_custom": true,
+  "source_path": "source/baked\\island_tree_02_lod1.fbx",
+  "exported_preview_triangles": 45000,
+  "exported_glb": "public\\assets\\models\\island_tree_02.glb",
+  "removed_missing_image_nodes": [],
+  "max_tris": 45000,
+  "render_seconds": 2.2562722000293434,
+  "multiview_path": "public\\assets\\multiview\\island_tree_02_4view.png",
+  "preview_sha256": "839f995de48dce9b6acd34bf8a50595da815dc0bc710822248f06a77a3de4158",
+  "preview_telemetry": {
+    "blender_version": "4.5.14 LTS",
+    "object_count": 1,
+    "mesh_names": [
+      "island_tree_02_LOD1_preview"
+    ],
+    "total_vertices": 100986,
+    "total_triangles": 45000,
+    "source_triangles": 45000,
+    "material_slots": {
+      "unique_names": [
+        "island_tree_02",
+        "island_tree_02_branches",
+        "island_tree_02_leaves"
+      ],
+      "per_mesh": {
+        "island_tree_02_LOD1_preview": 3
+      },
+      "has_unassigned": false
+    },
+    "uv_layers": {
+      "count": 1,
+      "names": [
+        "UVMap"
+      ],
+      "per_mesh": {
+        "island_tree_02_LOD1_preview": [
+          "UVMap"
+        ]
+      },
+      "has_missing_uv": false
+    },
+    "world_bbox_m": [
+      3.9500558376312256,
+      4.073254466056824,
+      3.4087914638221264
+    ],
+    "has_non_uniform_scale": false,
+    "degenerate_faces_count": 0,
+    "has_normals_custom": true
+  }
+}

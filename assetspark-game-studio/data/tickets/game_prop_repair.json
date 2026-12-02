@@ -1,0 +1,66 @@
+[
+  {
+    "ticket_id": "TK-101",
+    "title": "装备箱双 UV PBR 返修",
+    "status": "IN_REVIEW",
+    "version": "V1",
+    "groups": {
+      "模型": [
+        "models/treasure_chest_pbr.glb"
+      ],
+      "贴图": [
+        "crate/tex_02_basecolor.png",
+        "crate/tex_02_orm.png",
+        "crate/tex_normal.png",
+        "crate/crate-uv1.png"
+      ],
+      "对照": [
+        "crate/crate-hero-01.png",
+        "crate/crate-hero-03.png"
+      ]
+    },
+    "note": "",
+    "revisions": []
+  },
+  {
+    "ticket_id": "TK-102",
+    "title": "PBR 法线与粗糙度缺陷质检",
+    "status": "BLOCKED",
+    "version": "V1",
+    "groups": {
+      "贴图": [
+        "pbr_qa/sample_normal_corrupt.png",
+        "pbr_qa/sample_normal_opengl_yflip.png",
+        "pbr_qa/sample_normal_bc5_xy_only.png",
+        "pbr_qa/sample_roughness_clipped.png",
+        "pbr_qa/sample_albedo_energy_bad.png"
+      ],
+      "修复对照": [
+        "pbr_qa/normal_corrupt_repaired.png",
+        "pbr_qa/roughness_clipped_repaired.png",
+        "pbr_qa/albedo_energy_bad_repaired.png"
+      ]
+    },
+    "note": "",
+    "revisions": []
+  },
+  {
+    "ticket_id": "TK-103",
+    "title": "角色与场景分层 PSD 交付",
+    "status": "IN_REVIEW",
+    "version": "V1",
+    "groups": {
+      "分层": [
+        "auto_psd/game_2d_character_split.psd"
+      ],
+      "贴图": [
+        "auto_psd/char_dark_ui_raw.png",
+        "auto_psd/char_dark_ui_defringed.png",
+        "auto_psd/char_input_portrait.png",
+        "auto_psd/wuxia_input_concept.png"
+      ]
+    },
+    "note": "",
+    "revisions": []
+  }
+]

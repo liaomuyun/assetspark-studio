@@ -1,0 +1,107 @@
+{
+  "edges": [
+    {
+      "fromNode": "node_foliage_src",
+      "fromSide": "right",
+      "id": "edge_0",
+      "toNode": "node_validate_gate",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "node_tree_3d",
+      "fromSide": "right",
+      "id": "edge_2",
+      "toNode": "node_validate_gate",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "node_validate_gate",
+      "fromSide": "right",
+      "id": "edge_4",
+      "toNode": "node_voronoi_repair",
+      "toSide": "left"
+    },
+    {
+      "fromNode": "node_voronoi_repair",
+      "fromSide": "right",
+      "id": "edge_5",
+      "toNode": "node_multiview_mcp",
+      "toSide": "left"
+    }
+  ],
+  "nodes": [
+    {
+      "color": "4",
+      "height": 90,
+      "id": "node_foliage_src",
+      "label": "Unpadded foliage RGBA",
+      "spark": {
+        "asset_id": "pbr_qa/sample_foliage_unpadded_rgba.png"
+      },
+      "text": "Unpadded foliage RGBA",
+      "type": "text",
+      "width": 260,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "color": "4",
+      "height": 90,
+      "id": "node_tree_3d",
+      "label": "Island tree · LOD1",
+      "spark": {
+        "asset_id": "models/island_tree_02.glb"
+      },
+      "text": "Island tree · LOD1",
+      "type": "text",
+      "width": 260,
+      "x": 0,
+      "y": 260
+    },
+    {
+      "color": "5",
+      "height": 90,
+      "id": "node_validate_gate",
+      "label": "Mandatory gate · validate_asset",
+      "spark": {
+        "action": "validate_asset"
+      },
+      "text": "Mandatory gate · validate_asset",
+      "type": "text",
+      "width": 260,
+      "x": 330,
+      "y": 170
+    },
+    {
+      "color": "5",
+      "height": 90,
+      "id": "node_voronoi_repair",
+      "label": "Voronoi / PBR auto-repair",
+      "spark": {
+        "action": "repair_asset"
+      },
+      "text": "Voronoi / PBR auto-repair",
+      "type": "text",
+      "width": 260,
+      "x": 660,
+      "y": 170
+    },
+    {
+      "color": "5",
+      "height": 90,
+      "id": "node_multiview_mcp",
+      "label": "Multi-view QA / MCP export",
+      "spark": {
+        "action": "multiview"
+      },
+      "text": "Multi-view QA / MCP export",
+      "type": "text",
+      "width": 260,
+      "x": 990,
+      "y": 170
+    }
+  ],
+  "sparkMeta": {
+    "workspace": "foliage_asset_qa"
+  }
+}
